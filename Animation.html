@@ -1,0 +1,79 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       body{
+        margin: 10px;
+        padding: 10px;
+        box-sizing: border-box;
+       }
+    .container{
+        position: relative;
+        width: 100px;
+        margin: auto;
+        overflow: hidden;
+        border-radius: 15px;
+
+    }
+    .carousel-slide{
+        display: flex;
+        transition: transform 0.7s ease-in-out;
+    }
+    .carousel-slide img{
+        width: 300px;
+        flex-shrink: 0;
+    }
+    .previous, .next{
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(0,0,0,0.5);
+        color: white;
+        border: none;
+        padding: 20px;
+        cursor: pointer;
+        font-size: 25px;
+
+    }
+    .previous{
+        left:10px ;
+
+    }
+    .next{
+        right: 10px;
+
+    }
+    .previous:hover,.next:hover{
+        background-color: rgba(0,0,0,1);
+    }
+    .dot-container{
+        position: absolute;
+        bottom: 20px;
+        width: 100px;
+        text-align: center;
+    }
+
+    </style>
+</head>
+<body>
+    <div class="box"> <p class="typwriter">this is my first animation</p>AKACE GROUP OF COMPANY</div>
+    <div class="container">
+        <div class="carousel slide">
+            <img src="animation/portfolio-1.jpg" alt="">
+            <img src="animation/portfolio-2.jpg" alt="">
+            <img src="animation/portfolio-3.jpg" alt="">
+
+        </div>
+        <button class="previous">previous</button>
+         <button class="next">next</button>
+
+         <div class="dots">
+             <span class="active"></span>
+              <span class="active"></span>
+         </div>
+
+    </div>
+</body>
+</html>
